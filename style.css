@@ -1,0 +1,134 @@
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+}
+
+.container {
+	max-width: 650px;
+	margin: 40px auto;
+	background: #fff;
+	padding: 32px 28px 28px 28px;
+	border-radius: 16px;
+	box-shadow: 0 6px 32px rgba(0,0,0,0.10);
+	border: 1px solid #e3e3e3;
+}
+
+h1 {
+	text-align: center;
+	color: #2d3a4b;
+	margin-bottom: 24px;
+	letter-spacing: 1px;
+}
+
+.controls {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 28px;
+	justify-content: center;
+}
+
+select, button {
+	padding: 8px 14px;
+	border-radius: 6px;
+	border: 1px solid #bfc9d1;
+	font-size: 1rem;
+	background: #f7fafc;
+	transition: border 0.2s, box-shadow 0.2s;
+}
+select:focus, button:focus {
+	outline: none;
+	border: 1.5px solid #6a9ae2;
+	box-shadow: 0 0 0 2px #e3eefd;
+}
+
+button {
+	background: #6a9ae2;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	font-weight: 500;
+	box-shadow: 0 2px 8px rgba(106,154,226,0.08);
+	transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover {
+	background: #4a7ac7;
+	box-shadow: 0 4px 16px rgba(106,154,226,0.13);
+}
+
+#movie-list {
+	margin-bottom: 32px;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 18px;
+}
+
+.movie-card {
+	background: linear-gradient(100deg, #f7fafc 80%, #e3eefd 100%);
+	border: 1.5px solid #e3eefd;
+	border-radius: 10px;
+	padding: 18px 20px 14px 20px;
+	box-shadow: 0 2px 12px rgba(106,154,226,0.07);
+	transition: box-shadow 0.2s, border 0.2s;
+}
+.movie-card:hover {
+	box-shadow: 0 6px 24px rgba(106,154,226,0.13);
+	border: 1.5px solid #6a9ae2;
+}
+.movie-card h3 {
+	margin: 0 0 8px 0;
+	color: #2d3a4b;
+	font-size: 1.2rem;
+}
+.movie-card p {
+	margin: 4px 0;
+	color: #3d4d5c;
+	font-size: 1rem;
+}
+
+form#add-movie-form {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin-top: 18px;
+}
+form#add-movie-form input[type="text"],
+form#add-movie-form input[type="number"] {
+	padding: 8px 12px;
+	border-radius: 6px;
+	border: 1px solid #bfc9d1;
+	font-size: 1rem;
+	background: #f7fafc;
+	transition: border 0.2s, box-shadow 0.2s;
+}
+form#add-movie-form input:focus {
+	outline: none;
+	border: 1.5px solid #6a9ae2;
+	box-shadow: 0 0 0 2px #e3eefd;
+}
+form#add-movie-form button {
+	align-self: flex-end;
+	margin-top: 6px;
+}
+
+h2 {
+	margin-top: 36px;
+	color: #2d3a4b;
+	font-size: 1.1rem;
+	letter-spacing: 0.5px;
+}
+
+@media (max-width: 700px) {
+	.container {
+		max-width: 98vw;
+		padding: 10px;
+	}
+	#movie-list {
+		gap: 10px;
+	}
+	.movie-card {
+		padding: 12px 8px 10px 8px;
+	}
+}

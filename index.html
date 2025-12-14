@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="container">
+            <h1>Кінобібліотека</h1>
+            <div class="controls">
+                <select id="genre-filter"></select>
+                <select id="sort-filter">
+                    <option value="">Сортувати за роком</option>
+                    <option value="asc">За зростанням</option>
+                    <option value="desc">За спаданням</option>
+                </select>
+                <button id="clear-filter">Очистити фільтр</button>
+            </div>
+            <div id="movie-list"></div>
+            <h2>Додати фільм</h2>
+            <form id="add-movie-form">
+                <input type="text" name="title" placeholder="Назва" required>
+                <input type="text" name="director" placeholder="Режисер" required>
+                <input type="text" name="genre" placeholder="Жанр" required>
+                <input type="number" name="year" placeholder="Рік" required min="1900" max="2100">
+                <button type="submit">Додати</button>
+            </form>
+        </div>
+        <script src="app.js"></script>
+</body>
+</html>
