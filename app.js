@@ -1,16 +1,13 @@
-// Основна логіка для кінобібліотеки
 let movies = [];
 let filteredMovies = [];
 let genres = new Set();
 
-// DOM елементи
 const movieList = document.getElementById('movie-list');
 const genreFilter = document.getElementById('genre-filter');
 const sortFilter = document.getElementById('sort-filter');
 const clearFilterBtn = document.getElementById('clear-filter');
 const addMovieForm = document.getElementById('add-movie-form');
 
-// Завантаження фільмів з JSON
 fetch('movies.json')
   .then(res => res.json())
   .then(data => {
